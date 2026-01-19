@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Attorneys | Justice Law Partners</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Additional styles for attorneys page */
+        .attorneys-intro {
+            padding: 80px 0;
+            text-align: center;
+            background-color: #f8f9fa;
+        }
+        
+        .attorneys-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 80px 0;
+        }
+        
+        .attorney-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .attorney-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .attorney-image {
+            height: 300px;
+            background-color: #e6e9ef;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #1a3c6e;
+        }
+        
+        .attorney-image i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #d4af37;
+        }
+        
+        .attorney-info {
+            padding: 30px;
+        }
+        
+        .attorney-name {
+            color: #1a3c6e;
+            margin-bottom: 5px;
+        }
+        
+        .attorney-title {
+            color: #d4af37;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+        
+        .attorney-bio {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .attorney-specialties {
+            margin-bottom: 25px;
+        }
+        
+        .specialty-tag {
+            display: inline-block;
+            background-color: #f0f4f8;
+            color: #1a3c6e;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .attorney-contact {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .attorney-contact a {
+            color: #1a3c6e;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .attorney-contact a:hover {
+            color: #d4af37;
+        }
+        
+        .team-stats {
+            padding: 80px 0;
+            background-color: #0f2849;
+            color: white;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .stat-box h3 {
+            color: #d4af37;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        .stat-box p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1><i class="fas fa-balance-scale"></i> Justice Law Partners</h1>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Practice Areas</a></li>
+                    <li><a href="attorneys.html" class="active">Our Attorneys</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tel:+15551234567" class="btn-phone"><i class="fas fa-phone"></i> 700546283</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Attorneys</h1>
+            <p>Meet our team of experienced legal professionals dedicated to your success</p>
+        </div>
+    </section>
+
+    <!-- Team Introduction -->
+    <section class="attorneys-intro">
+        <div class="container">
+            <h2 class="section-title">Experienced Legal Advocates</h2>
+            <p class="section-subtitle">Our attorneys bring together decades of combined experience across multiple practice areas. Each member of our team is committed to providing exceptional legal representation with personalized attention to every client's unique needs.</p>
+        </div>
+    </section>
+
+    <!-- Attorneys Grid -->
+    <section class="attorneys-main">
+        <div class="container">
+            <div class="attorneys-grid">
+                <!-- Attorney 1 -->
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>Robert Justice</p>
+                    </div>
+                    <div class="attorney-info">
+                        <h3 class="attorney-name">Robert Justice</h3>
+                        <p class="attorney-title">Founding Partner & Senior Attorney</p>
+                        <p class="attorney-bio">With over 30 years of experience, Robert founded Justice Law Partners in 1998. He specializes in complex corporate litigation and has successfully argued before state and federal appellate courts.</p>
+                        <div class="attorney-specialties">
+                            <span class="specialty-tag">Corporate Law</span>
+                            <span class="specialty-tag">Commercial Litigation</span>
+                            <span class="specialty-tag">Mergers & Acquisitions</span>
+                        </div>
+                        <div class="attorney-contact">
+                            <a href="mailto:rjustice@justicelaw.com"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="tel:+15551234568"><i class="fas fa-phone"></i> (555) 123-4568</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attorney 2 -->
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>Sarah Mitchell</p>
+                    </div>
+                    <div class="attorney-info">
+                        <h3 class="attorney-name">Sarah Mitchell</h3>
+                        <p class="attorney-title">Partner, Personal Injury Division</p>
+                        <p class="attorney-bio">Sarah has dedicated her 18-year career to personal injury law. She has secured millions in compensation for clients injured in accidents, medical malpractice, and workplace incidents.</p>
+                        <div class="attorney-specialties">
+                            <span class="specialty-tag">Personal Injury</span>
+                            <span class="specialty-tag">Medical Malpractice</span>
+                            <span class="specialty-tag">Wrongful Death</span>
+                        </div>
+                        <div class="attorney-contact">
+                            <a href="mailto:smitchell@justicelaw.com"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="tel:+15551234569"><i class="fas fa-phone"></i> (555) 123-4569</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attorney 3 -->
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>David Chen</p>
+                    </div>
+                    <div class="attorney-info">
+                        <h3 class="attorney-name">David Chen</h3>
+                        <p class="attorney-title">Partner, Family Law Division</p>
+                        <p class="attorney-bio">David brings compassion and expertise to complex family law matters. With 15 years of experience, he focuses on divorce, child custody, and adoption cases, prioritizing his clients' emotional wellbeing.</p>
+                        <div class="attorney-specialties">
+                            <span class="specialty-tag">Divorce</span>
+                            <span class="specialty-tag">Child Custody</span>
+                            <span class="specialty-tag">Adoption Law</span>
+                        </div>
+                        <div class="attorney-contact">
+                            <a href="mailto:dchen@justicelaw.com"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="tel:+15551234570"><i class="fas fa-phone"></i> (555) 123-4570</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attorney 4 -->
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>Maria Rodriguez</p>
+                    </div>
+                    <div class="attorney-info">
+                        <h3 class="attorney-name">Maria Rodriguez</h3>
+                        <p class="attorney-title">Senior Attorney, Real Estate Law</p>
+                        <p class="attorney-bio">Maria has 12 years of experience in real estate transactions and disputes. She represents buyers, sellers, developers, and landlords in both residential and commercial real estate matters.</p>
+                        <div class="attorney-specialties">
+                            <span class="specialty-tag">Real Estate</span>
+                            <span class="specialty-tag">Property Law</span>
+                            <span class="specialty-tag">Landlord-Tenant</span>
+                        </div>
+                        <div class="attorney-contact">
+                            <a href="mailto:mrodriguez@justicelaw.com"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="tel:+15551234571"><i class="fas fa-phone"></i> (555) 123-4571</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attorney 5 -->
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>James Wilson</p>
+                    </div>
+                    <div class="attorney-info">
+                        <h3 class="attorney-name">James Wilson</h3>
+                        <p class="attorney-title">Senior Attorney, Criminal Defense</p>
+                        <p class="attorney-bio">A former prosecutor with 14 years of experience, James now focuses on criminal defense. He provides aggressive representation for clients facing state and federal criminal charges.</p>
+                        <div class="attorney-specialties">
+                            <span class="specialty-tag">Criminal Defense</span>
+                            <span class="specialty-tag">DUI/DWI</span>
+                            <span class="specialty-tag">Drug Crimes</span>
+                        </div>
+                        <div class="attorney-contact">
+                            <a href="mailto:jwilson@justicelaw.com"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="tel:+15551234572"><i class="fas fa-phone"></i> (555) 123-4572</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attorney 6 -->
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>Jennifer Park</p>
+                    </div>
+                    <div class="attorney-info">
+                        <h3 class="attorney-name">Jennifer Park</h3>
+                        <p class="attorney-title">Associate Attorney, Employment Law</p>
+                        <p class="attorney-bio">Jennifer represents both employers and employees in employment disputes. With 8 years of experience, she focuses on discrimination, wrongful termination, and wage/hour claims.</p>
+                        <div class="attorney-specialties">
+                            <span class="specialty-tag">Employment Law</span>
+                            <span class="specialty-tag">Discrimination</span>
+                            <span class="specialty-tag">Wrongful Termination</span>
+                        </div>
+                        <div class="attorney-contact">
+                            <a href="mailto:jpark@justicelaw.com"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="tel:+15551234573"><i class="fas fa-phone"></i> (555) 123-4573</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Statistics -->
+    <section class="team-stats">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Our Team By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>15+</h3>
+                    <p>Experienced Attorneys</p>
+                </div>
+                <div class="stat-box">
+                    <h3>150+</h3>
+                    <p>Years Combined Experience</p>
+                </div>
+                <div class="stat-box">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction Rate</p>
+                </div>
+                <div class="stat-box">
+                    <h3>6</h3>
+                    <p>Practice Area Specialties</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Schedule a Consultation With Our Attorneys</h2>
+                <p>Our attorneys are ready to listen to your legal concerns and provide expert guidance on your next steps.</p>
+                <a href="contact.html" class="btn-primary">Contact an Attorney Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-balance-scale"></i> Justice Law Partners</h3>
+                    <p>Providing exceptional legal services with integrity, expertise, and dedication to client success since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Practice Areas</a></li>
+                        <li><a href="attorneys.html">Our Attorneys</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Practice Areas</h4>
+                    <ul>
+                        <li><a href="services.html#corporate">Corporate Law</a></li>
+                        <li><a href="services.html#real-estate">Real Estate</a></li>
+                        <li><a href="services.html#personal-injury">Personal Injury</a></li>
+                        <li><a href="services.html#family">Family Law</a></li>
+                        <li><a href="services.html#criminal">Criminal Defense</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Justice Avenue, Suite 500<br>New York, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@justicelawpartners.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Justice Law Partners. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Disclaimer</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

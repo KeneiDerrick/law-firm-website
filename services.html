@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Areas | Justice Law Partners</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Additional styles for services page */
+        .service-detail {
+            padding: 100px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .service-detail:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .service-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .service-detail:nth-child(even) .service-content {
+            direction: rtl;
+        }
+        
+        .service-detail:nth-child(even) .service-text {
+            direction: ltr;
+        }
+        
+        .service-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+        
+        .service-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .service-list i {
+            color: #d4af37;
+        }
+        
+        .service-image {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .service-image .image-placeholder {
+            width: 100%;
+            height: 350px;
+        }
+        
+        @media (max-width: 768px) {
+            .service-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .service-detail:nth-child(even) .service-content {
+                direction: ltr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1><i class="fas fa-balance-scale"></i> Justice Law Partners</h1>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html" class="active">Practice Areas</a></li>
+                    <li><a href="attorneys.html">Our Attorneys</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tel:+15551234567" class="btn-phone"><i class="fas fa-phone"></i> (254) 700546283</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Practice Areas</h1>
+            <p>Comprehensive legal services tailored to your specific needs</p>
+        </div>
+    </section>
+
+    <!-- Practice Areas Navigation -->
+    <section class="practice-nav">
+        <div class="container">
+            <div class="practice-nav-links">
+                <a href="#corporate">Corporate Law</a>
+                <a href="#real-estate">Real Estate</a>
+                <a href="#personal-injury">Personal Injury</a>
+                <a href="#family">Family Law</a>
+                <a href="#criminal">Criminal Defense</a>
+                <a href="#employment">Employment Law</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Law -->
+    <section class="service-detail" id="corporate">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h2 class="section-title">Corporate Law</h2>
+                    <p>Our corporate law team provides comprehensive legal services to businesses of all sizes, from startups to multinational corporations. We help clients navigate complex business transactions and ensure regulatory compliance.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Business formation and structuring</li>
+                        <li><i class="fas fa-check"></i> Mergers and acquisitions</li>
+                        <li><i class="fas fa-check"></i> Contract drafting and negotiation</li>
+                        <li><i class="fas fa-check"></i> Corporate governance and compliance</li>
+                        <li><i class="fas fa-check"></i> Intellectual property protection</li>
+                        <li><i class="fas fa-check"></i> Shareholder agreements and disputes</li>
+                    </ul>
+                    <a href="contact.html" class="btn-primary">Schedule Corporate Consultation</a>
+                </div>
+                <div class="service-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-briefcase"></i>
+                        <p>Corporate Law Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Estate -->
+    <section class="service-detail" id="real-estate">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h2 class="section-title">Real Estate Law</h2>
+                    <p>Our real estate attorneys represent buyers, sellers, developers, landlords, and tenants in all aspects of real property transactions and disputes. We help clients navigate the complexities of real estate law with confidence.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Residential and commercial transactions</li>
+                        <li><i class="fas fa-check"></i> Lease agreements and negotiations</li>
+                        <li><i class="fas fa-check"></i> Title examination and insurance</li>
+                        <li><i class="fas fa-check"></i> Zoning and land use issues</li>
+                        <li><i class="fas fa-check"></i> Real estate development</li>
+                        <li><i class="fas fa-check"></i> Foreclosure defense</li>
+                    </ul>
+                    <a href="contact.html" class="btn-primary">Discuss Real Estate Matters</a>
+                </div>
+                <div class="service-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-home"></i>
+                        <p>Real Estate Law Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Injury -->
+    <section class="service-detail" id="personal-injury">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h2 class="section-title">Personal Injury</h2>
+                    <p>If you've been injured due to someone else's negligence, our personal injury attorneys will fight to get you the compensation you deserve. We handle cases with compassion and aggressive representation.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Car, truck, and motorcycle accidents</li>
+                        <li><i class="fas fa-check"></i> Medical malpractice</li>
+                        <li><i class="fas fa-check"></i> Workplace injuries</li>
+                        <li><i class="fas fa-check"></i> Slip and fall accidents</li>
+                        <li><i class="fas fa-check"></i> Wrongful death claims</li>
+                        <li><i class="fas fa-check"></i> Product liability cases</li>
+                    </ul>
+                    <a href="contact.html" class="btn-primary">Free Injury Case Evaluation</a>
+                </div>
+                <div class="service-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-injured"></i>
+                        <p>Personal Injury Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Law -->
+    <section class="service-detail" id="family">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h2 class="section-title">Family Law</h2>
+                    <p>Our family law attorneys provide sensitive and effective representation in all family-related legal matters. We understand the emotional challenges our clients face and work to achieve the best possible outcomes.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Divorce and legal separation</li>
+                        <li><i class="fas fa-check"></i> Child custody and visitation</li>
+                        <li><i class="fas fa-check"></i> Child and spousal support</li>
+                        <li><i class="fas fa-check"></i> Prenuptial and postnuptial agreements</li>
+                        <li><i class="fas fa-check"></i> Adoption and guardianship</li>
+                        <li><i class="fas fa-check"></i> Domestic violence protection</li>
+                    </ul>
+                    <a href="contact.html" class="btn-primary">Schedule Family Law Consultation</a>
+                </div>
+                <div class="service-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-users"></i>
+                        <p>Family Law Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Criminal Defense -->
+    <section class="service-detail" id="criminal">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h2 class="section-title">Criminal Defense</h2>
+                    <p>If you're facing criminal charges, our experienced defense attorneys will protect your rights and provide aggressive representation. We handle both state and federal criminal cases at all levels.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> DUI/DWI defense</li>
+                        <li><i class="fas fa-check"></i> Drug offenses</li>
+                        <li><i class="fas fa-check"></i> Assault and violent crimes</li>
+                        <li><i class="fas fa-check"></i> Theft and property crimes</li>
+                        <li><i class="fas fa-check"></i> White collar crimes</li>
+                        <li><i class="fas fa-check"></i> Appeals and post-conviction relief</li>
+                    </ul>
+                    <a href="contact.html" class="btn-primary">Immediate Criminal Defense Help</a>
+                </div>
+                <div class="service-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-gavel"></i>
+                        <p>Criminal Defense Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Employment Law -->
+    <section class="service-detail" id="employment">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h2 class="section-title">Employment Law</h2>
+                    <p>We represent both employers and employees in all aspects of employment law, from compliance counseling to litigation. Our goal is to help clients navigate workplace legal issues effectively.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Discrimination and harassment claims</li>
+                        <li><i class="fas fa-check"></i> Wrongful termination</li>
+                        <li><i class="fas fa-check"></i> Wage and hour disputes</li>
+                        <li><i class="fas fa-check"></i> Employment contracts</li>
+                        <li><i class="fas fa-check"></i> Workplace policies and compliance</li>
+                        <li><i class="fas fa-check"></i> Non-compete agreements</li>
+                    </ul>
+                    <a href="contact.html" class="btn-primary">Discuss Employment Matters</a>
+                </div>
+                <div class="service-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-briefcase"></i>
+                        <p>Employment Law Services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-balance-scale"></i> Justice Law Partners</h3>
+                    <p>Providing exceptional legal services with integrity, expertise, and dedication to client success since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Practice Areas</a></li>
+                        <li><a href="attorneys.html">Our Attorneys</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Practice Areas</h4>
+                    <ul>
+                        <li><a href="services.html#corporate">Corporate Law</a></li>
+                        <li><a href="services.html#real-estate">Real Estate</a></li>
+                        <li><a href="services.html#personal-injury">Personal Injury</a></li>
+                        <li><a href="services.html#family">Family Law</a></li>
+                        <li><a href="services.html#criminal">Criminal Defense</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Justice Avenue, Suite 500<br>New York, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@justicelawpartners.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Justice Law Partners. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Disclaimer</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
